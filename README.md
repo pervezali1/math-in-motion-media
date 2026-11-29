@@ -42,3 +42,4 @@ Rendered episodes for the Python I playlist.
 - `discrete-math/dm29_combinations_16x9.mp4`: Ep. 29, Combinations (YouTube video, 1920x1080, 3:59) + `dm29_thumbnail.png`
 - `discrete-math/dm30_pigeonhole_16x9.mp4`: Ep. 30, The pigeonhole principle (YouTube video, 1920x1080, 3:52) + `dm30_thumbnail.png`
 - `discrete-math/dm31_pascal_16x9.mp4`: Ep. 31, Pascal's triangle and the binomial theorem (YouTube video, 1920x1080, 3:53) + `dm31_thumbnail.png`
+- `discrete-math/dm33_stars_bars_16x9.mp4`: Ep. 33, Stars and bars (YouTube video, 1920x1080, 4:03) + `dm33_thumbnail.png`
