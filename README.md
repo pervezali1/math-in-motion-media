@@ -54,3 +54,4 @@ Rendered episodes for the Python I playlist.
 - `discrete-math/dm40_state_machines_16x9.mp4`: Ep. 40, Finite state machines (YouTube video, 1920x1080, 4:05) + `dm40_thumbnail.png`
 - `discrete-math/dm41_big_o_16x9.mp4`: Ep. 41, Big-O: how fast do algorithms grow? (YouTube video, 1920x1080, 4:03) + `dm41_thumbnail.png`
 - `discrete-math/dm42_halting_16x9.mp4`: Ep. 42, The halting problem (YouTube video, 1920x1080, 4:14) + `dm42_thumbnail.png`
+- `discrete-math/dm42b_p_vs_np_16x9.mp4`: Ep. 42b, P vs NP: the million-dollar question (bonus finale) (YouTube video, 1920x1080, 4:05) + `dm42b_thumbnail.png`
