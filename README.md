@@ -47,3 +47,4 @@ Rendered episodes for the Python I playlist.
 - `discrete-math/dm33_stars_bars_16x9.mp4`: Ep. 33, Stars and bars (YouTube video, 1920x1080, 4:03) + `dm33_thumbnail.png`
 - `discrete-math/dm34_euler_paths_16x9.mp4`: Ep. 34, Euler paths and the seven bridges of Königsberg (YouTube video, 1920x1080, 3:45) + `dm34_thumbnail.png`
 - `discrete-math/dm35_trees_16x9.mp4`: Ep. 35, Trees (YouTube video, 1920x1080, 4:04) + `dm35_thumbnail.png`
+- `discrete-math/dm37_coloring_16x9.mp4`: Ep. 37, Graph coloring (YouTube video, 1920x1080, 4:11) + `dm37_thumbnail.png`
