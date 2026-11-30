@@ -45,4 +45,5 @@ Rendered episodes for the Python I playlist.
 - `discrete-math/dm31b_birthday_16x9.mp4`: Ep. 31b, The birthday paradox (bonus) (YouTube video, 1920x1080, 4:12) + `dm31b_thumbnail.png`
 - `discrete-math/dm32_derangements_16x9.mp4`: Ep. 32, Derangements (YouTube video, 1920x1080, 4:09) + `dm32_thumbnail.png`
 - `discrete-math/dm33_stars_bars_16x9.mp4`: Ep. 33, Stars and bars (YouTube video, 1920x1080, 4:03) + `dm33_thumbnail.png`
+- `discrete-math/dm34_euler_paths_16x9.mp4`: Ep. 34, Euler paths and the seven bridges of Königsberg (YouTube video, 1920x1080, 3:45) + `dm34_thumbnail.png`
 - `discrete-math/dm35_trees_16x9.mp4`: Ep. 35, Trees (YouTube video, 1920x1080, 4:04) + `dm35_thumbnail.png`
