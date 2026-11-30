@@ -52,4 +52,5 @@ Rendered episodes for the Python I playlist.
 - `discrete-math/dm38_planar_16x9.mp4`: Ep. 38, Planar graphs and Euler's formula (YouTube video, 1920x1080, 4:08) + `dm38_thumbnail.png`
 - `discrete-math/dm39_logic_gates_16x9.mp4`: Ep. 39, Logic gates and binary addition (YouTube video, 1920x1080, 4:02) + `dm39_thumbnail.png`
 - `discrete-math/dm40_state_machines_16x9.mp4`: Ep. 40, Finite state machines (YouTube video, 1920x1080, 4:05) + `dm40_thumbnail.png`
+- `discrete-math/dm41_big_o_16x9.mp4`: Ep. 41, Big-O: how fast do algorithms grow? (YouTube video, 1920x1080, 4:03) + `dm41_thumbnail.png`
 - `discrete-math/dm42_halting_16x9.mp4`: Ep. 42, The halting problem (YouTube video, 1920x1080, 4:14) + `dm42_thumbnail.png`
